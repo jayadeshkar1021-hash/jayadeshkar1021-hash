@@ -1,5 +1,14 @@
 <h1 align="center">Jaya Deshkar</h1>
-<h3 align="center">Process Excellence Professional · Lean Six Sigma Green Belt<br>Founder, Deshkar Coaching Classes · Dubai, UAE</h3>
+
+<h3 align="center">Process Excellence · Program & Project Management · Continuous Improvement · Operational Excellence</h3>
+
+<p align="center">
+📍 Bengaluru, India &nbsp;|&nbsp; E-commerce (Flipkart) · Quick Commerce (Swiggy)
+</p>
+
+<p align="center">
+<b>Certified:</b> Lean Six Sigma Green Belt · Business Analysis · CSCMP Supply Chain · Quality Assurance
+</p>
 
 <p align="center">
 I find where processes break down and fix them with data, so the improvements last.
@@ -15,20 +24,23 @@ I find where processes break down and fix them with data, so the improvements la
 
 ## 📈 Impact at a glance
 
-| 28% | 15% | 9% | 15+ | 70+ |
-|:---:|:---:|:---:|:---:|:---:|
-| fewer contacts per incident | fewer escalations | fewer order cancellations | initiatives led | people trained |
+| 28% | 34% | 17% | 23% |
+|:---:|:---:|:---:|:---:|
+| **Contacts per incident reduced** | **Incidents reduced** | **Quality score improved** | **Waiting time reduced** |
+
+| 12% | 200+ | 15+ | 70+ |
+|:---:|:---:|:---:|:---:|
+| **SSAT improved** | **SOPs designed and revamped** | **Improvement initiatives led** | **People trained** |
 
 ---
 
 ## ⭐ Featured projects
 
-| Project | Problem | What I did | Result |
-|---|---|---|---|
-| **[Project name 1]** | [What was broken] | DMAIC, root cause analysis, process redesign | **-28%** contacts per incident |
-| **[Project name 2]** | [What was broken] | BPMN As-Is/To-Be mapping, workflow simplification | **-15%** escalations |
-| **[Project name 3]** | [What was broken] | Data analysis in SQL and Power BI | **-9%** order cancellations |
-| **[Project name 4]** | Too many overlapping issue types | Simplified the issue-type structure | **185 → 85** issue types |
+| Project | Problem | What I did | Result | Project link |
+|---|---|---|---|---|
+| **Incidents and Contact Reduction** | Seller incidents and contacts rose because sellers kept following up on the same incidents. This breached our metrics and increased seller dissatisfaction. | Extracted data with Flipkart's SQL tool and validated the numbers. Used Pareto to pick the top 10 issue types and set the baseline (30k incidents, 1.1 contacts per incident). Ran SIPOC, VoC, audits and scrubbing, converted VoC to CTQ, and mapped the process with VSM. Found root causes with a fishbone diagram and aligned stakeholders across product, accounting, settlement, vendors, operations, quality and training. Implemented through SOP changes, help centre data changes and product changes. Used control charts and post-implementation audits, and shared feedback with all stakeholders. | **-28%** contacts per incident<br>**-34%** incidents<br>**+12%** SSAT | [add link] |
+| **SOP Standardization** | Seller SOPs had too many overlapping issue types, which made them hard to use. | Grouped the 185 issue types into categories (Tax, GST, Payments, Reconciliation, Payment Received and others). Used Pareto to keep the most important issue types and redesigned the content end to end. | **185 → 85** issue types<br>(target was 100) | [add link] |
+| **Quality Score Improvement** | Quality score baseline was 80%. | Used the same data-led approach: Pareto on error types, root cause analysis, SOP and training updates, quality calibration, and post-implementation audits. | **+17%** quality score | [add link] |
 
 ➡️ Full case studies: [add your portfolio link]
 
@@ -36,23 +48,42 @@ I find where processes break down and fix them with data, so the improvements la
 
 ## 🛠️ Skills and tools
 
-**Methods:** `Lean Six Sigma` `DMAIC` `Root Cause Analysis` `BPMN Process Mapping` `KPI Governance`
+**Business analysis and process design**
+PRD · BPMN 2.0 Process Modelling · Business Process Re-engineering · As-Is/To-Be Mapping · Gap Analysis · Root Cause Analysis · User Acceptance Testing (UAT) · KPI Definition and Governance · SOP Design · Data Analysis and Reporting · Dashboards
 
-**Tools:** `Power BI` `SQL` `Claude AI` `Microsoft Copilot` `Excel`
+**Transformation methods**
+Lean Six Sigma (Green Belt) · DMAIC/DMADV · PDCA · Kaizen · Value Stream Mapping · Pareto · Continuous Improvement · Digital Transformation · Design Thinking · Change Management · Process Automation
+
+**Training and enablement**
+Training Needs Analysis · Process and SOP Training · New-Hire Onboarding · Quality Calibration · Coaching and Mentoring
+
+**Quality, compliance and customer experience**
+Customer Experience · Compliance and Audit · Quality Assurance · SLA Management · Escalation Management
+
+**Supply chain and operations**
+Order Management · Seller/Vendor Operations · Logistics Workflow Optimisation · Fulfilment Process Improvement
+
+**Delivery and collaboration**
+Project Management · Agile/Scrum · Cross-Functional and Vendor Stakeholder Management · Go-to-Market (GTM) Execution
+
+**Tools**
+Power BI · Advanced Excel · Google Sheets · SQL (Basic) · Jira · Figma · Lucidchart (BPMN) · Salesforce · Sprinklr · Genesys · Ubona · Claude AI and Microsoft Copilot (prompt writing, automation)
 
 ---
 
-## 🔭 Currently
-
-- Publishing case studies of my process improvement work
-- Growing **Deshkar Coaching Classes**
-- Learning data analysis and workflow automation
-- Open to **Process Excellence / Operational Excellence** roles in the UAE
+## 🌱 Currently learning
+Analytics and AI-driven process flows
 
 ---
 
 ## 💬 Ask me about
-Lean Six Sigma · DMAIC · Root cause analysis · KPI governance · Using AI to automate process work · Running a coaching business
+- Reducing incidents and contacts in e-commerce and quick commerce operations
+- Seller and vendor operations
+- SOP design and standardization
+- Quality score frameworks and calibration
+- DMAIC, VSM and root cause analysis
+- KPI governance and post-implementation control
+- Using AI to automate process work
 
 ---
 
