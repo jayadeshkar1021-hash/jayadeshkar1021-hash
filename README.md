@@ -24,13 +24,13 @@ I find where processes break down and fix them with data, so the improvements la
 
 ## 📈 Impact at a glance
 
-| 28% | 34% | 17% | 23% |
+| 28% | 19% | 11% | 60% → 72% |
 |:---:|:---:|:---:|:---:|
-| **Contacts per incident reduced** | **Incidents reduced** | **Quality score improved** | **Waiting time reduced** |
+| **Seller contacts reduced** (40,500 → 29,000) | **Contacts per incident reduced** (1.50 → 1.21) | **Unique incidents reduced** (27,000 → 24,000) | **Seller satisfaction (SSAT)** (+12 points) |
 
-| 12% | 200+ | 15+ | 70+ |
+| 17% | 23% | 200+ | 15+ |
 |:---:|:---:|:---:|:---:|
-| **SSAT improved** | **SOPs designed and revamped** | **Improvement initiatives led** | **People trained** |
+| **Quality score improved** | **Waiting time reduced** | **SOPs designed and revamped** | **Improvement initiatives led** |
 
 ---
 
@@ -38,9 +38,9 @@ I find where processes break down and fix them with data, so the improvements la
 
 | Project | Problem | What I did | Result | Project link |
 |---|---|---|---|---|
-| **Incidents and Contact Reduction** | Seller incidents and contacts rose because sellers kept following up on the same incidents. This breached our metrics and increased seller dissatisfaction. | Extracted data with Flipkart's SQL tool and validated the numbers. Used Pareto to pick the top 10 issue types and set the baseline (30k incidents, 1.1 contacts per incident). Ran SIPOC, VoC, audits and scrubbing, converted VoC to CTQ, and mapped the process with VSM. Found root causes with a fishbone diagram and aligned stakeholders across product, accounting, settlement, vendors, operations, quality and training. Implemented through SOP changes, help centre data changes and product changes. Used control charts and post-implementation audits, and shared feedback with all stakeholders. | **-28%** contacts per incident<br>**-34%** incidents<br>**+12%** SSAT | [add link] |
-| **SOP Standardization** | Seller SOPs had too many overlapping issue types, which made them hard to use. | Grouped the 185 issue types into categories (Tax, GST, Payments, Reconciliation, Payment Received and others). Used Pareto to keep the most important issue types and redesigned the content end to end. | **185 → 85** issue types<br>(target was 100) | [add link] |
-| **Quality Score Improvement** | Quality score baseline was 80%. | Used the same data-led approach: Pareto on error types, root cause analysis, SOP and training updates, quality calibration, and post-implementation audits. | **+17%** quality score | [add link] |
+| **Incidents and Contact Reduction** | Seller incidents and contacts rose because sellers kept following up on the same incidents, breaching our metrics and hurting seller satisfaction. | Full DMAIC: SQL data extraction and validation, Pareto (top 10 issue types = 70% of incidents), SIPOC, VoC to CTQ, 50+ ticket audits per issue type, VSM, fishbone RCA. Removed non-value-add validations, rearranged steps, updated POCs, TATs and help centre articles, and fixed dashboards and the ticket counting pattern. Aligned product, accounting, settlement, vendors, operations, quality and training. | **-28%** contacts · **-19%** contacts per incident · **-11%** incidents · SSAT **60% → 72%** | [View case study](https://github.com/jayadeshkar1021-hash/incidents-contact-reduction) |
+| **SOP Standardization** | Seller SOPs had 185 overlapping issue types, which made them hard to use. | Grouped issue types into categories (Tax, GST, Payments, Reconciliation, Payment Received), kept the Pareto issue types and redesigned the content. | **185 → 85** issue types (target 100) | [View case study](https://github.com/jayadeshkar1021-hash/sop-standardization) |
+| **Quality Score Improvement** | Quality score baseline was 80%. | Pareto on error types, root cause analysis, SOP and training updates, calibration and post-implementation audits. | **+17%** quality score | [View case study](https://github.com/jayadeshkar1021-hash/quality-score-improvement) |
 
 ➡️ Full case studies: [add your portfolio link]
 
@@ -48,26 +48,13 @@ I find where processes break down and fix them with data, so the improvements la
 
 ## 🛠️ Skills and tools
 
-**Business analysis and process design**
-PRD · BPMN 2.0 Process Modelling · Business Process Re-engineering · As-Is/To-Be Mapping · Gap Analysis · Root Cause Analysis · User Acceptance Testing (UAT) · KPI Definition and Governance · SOP Design · Data Analysis and Reporting · Dashboards
-
-**Transformation methods**
-Lean Six Sigma (Green Belt) · DMAIC/DMADV · PDCA · Kaizen · Value Stream Mapping · Pareto · Continuous Improvement · Digital Transformation · Design Thinking · Change Management · Process Automation
-
-**Training and enablement**
-Training Needs Analysis · Process and SOP Training · New-Hire Onboarding · Quality Calibration · Coaching and Mentoring
-
-**Quality, compliance and customer experience**
-Customer Experience · Compliance and Audit · Quality Assurance · SLA Management · Escalation Management
-
-**Supply chain and operations**
-Order Management · Seller/Vendor Operations · Logistics Workflow Optimisation · Fulfilment Process Improvement
-
-**Delivery and collaboration**
-Project Management · Agile/Scrum · Cross-Functional and Vendor Stakeholder Management · Go-to-Market (GTM) Execution
-
-**Tools**
-Power BI · Advanced Excel · Google Sheets · SQL (Basic) · Jira · Figma · Lucidchart (BPMN) · Salesforce · Sprinklr · Genesys · Ubona · Claude AI and Microsoft Copilot (prompt writing, automation)
+| | |
+|---|---|
+| **Process excellence** | Lean Six Sigma (Green Belt) · DMAIC · Kaizen · Value Stream Mapping · Pareto · Root Cause Analysis |
+| **Business analysis** | BPMN 2.0 · As-Is/To-Be Mapping · Gap Analysis · PRD · UAT · KPI Governance |
+| **Operations and quality** | SOP Design · Quality Assurance · Seller/Vendor Operations · SLA and Escalation Management |
+| **People and delivery** | Project Management · Agile/Scrum · Stakeholder Management · Training and Coaching |
+| **Tools** | Power BI · SQL · Advanced Excel · Jira · Lucidchart · Claude AI · Microsoft Copilot |
 
 ---
 
