@@ -1,0 +1,78 @@
+<h1 align="center">Jaya Deshkar</h1>
+
+<h3 align="center">Process Excellence · Program & Project Management · Continuous Improvement · Operational Excellence</h3>
+
+<p align="center">
+📍 Bengaluru, India &nbsp;|&nbsp; E-commerce (Flipkart) · Quick Commerce (Swiggy)
+</p>
+
+<p align="center">
+<b>Certified:</b> Lean Six Sigma Green Belt · Business Analysis · CSCMP Supply Chain · Quality Assurance
+</p>
+
+<p align="center">
+I find where processes break down and fix them with data, so the improvements last.
+</p>
+
+<p align="center">
+<a href="https://linkedin.com/in/jaya-deshkar-a47a60239"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="mailto:jayadeshkar1021@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://drive.google.com/file/d/1OBaYYHjgLq-GE4BSlT5IrJVSK7eJLnVV/view?usp=drive_link"><img src="https://img.shields.io/badge/Resume-View-0F766E" alt="Resume"></a>
+</p>
+
+---
+
+## 📈 Impact at a glance
+
+| 28% | 19% | 11% | 60% → 72% |
+|:---:|:---:|:---:|:---:|
+| **Seller contacts reduced** (40,500 → 29,000) | **Contacts per incident reduced** (1.50 → 1.21) | **Unique incidents reduced** (27,000 → 24,000) | **Seller satisfaction (SSAT)** (+12 points) |
+
+| 17% | 23% | 200+ | 15+ |
+|:---:|:---:|:---:|:---:|
+| **Quality score improved** | **Waiting time reduced** | **SOPs designed and revamped** | **Improvement initiatives led** |
+
+---
+
+## ⭐ Featured projects
+
+| Project | Problem | What I did | Result | Project link |
+|---|---|---|---|---|
+| **Incidents and Contact Reduction** | Seller incidents and contacts rose because sellers kept following up on the same incidents, breaching our metrics and hurting seller satisfaction. | Full DMAIC: SQL data extraction and validation, Pareto (top 10 issue types = 70% of incidents), SIPOC, VoC to CTQ, 50+ ticket audits per issue type, VSM, fishbone RCA. Removed non-value-add validations, rearranged steps, updated POCs, TATs and help centre articles, and fixed dashboards and the ticket counting pattern. Aligned product, accounting, settlement, vendors, operations, quality and training. | **-28%** contacts · **-19%** contacts per incident · **-11%** incidents · SSAT **60% → 72%** | [View case study](https://github.com/jayadeshkar1021-hash/incidents-contact-reduction) |
+| **SOP Standardization** | Seller SOPs had 185 overlapping issue types, which made them hard to use. | Grouped issue types into categories (Tax, GST, Payments, Reconciliation, Payment Received), kept the Pareto issue types and redesigned the content. | **185 → 85** issue types (target 100) | [View case study](https://github.com/jayadeshkar1021-hash/sop-standardization) |
+| **Quality Score Improvement** | Quality score baseline was 80%. | Pareto on error types, root cause analysis, SOP and training updates, calibration and post-implementation audits. | **+17%** quality score | [View case study](https://github.com/jayadeshkar1021-hash/quality-score-improvement) |
+
+➡️ Full case studies: [add your portfolio link]
+
+---
+
+## 🛠️ Skills and tools
+
+| | |
+|---|---|
+| **Process excellence** | Lean Six Sigma (Green Belt) · DMAIC · Kaizen · Value Stream Mapping · Pareto · Root Cause Analysis |
+| **Business analysis** | BPMN 2.0 · As-Is/To-Be Mapping · Gap Analysis · PRD · UAT · KPI Governance |
+| **Operations and quality** | SOP Design · Quality Assurance · Seller/Vendor Operations · SLA and Escalation Management |
+| **People and delivery** | Project Management · Agile/Scrum · Stakeholder Management · Training and Coaching |
+| **Tools** | Power BI · SQL · Advanced Excel · Jira · Lucidchart · Claude AI · Microsoft Copilot |
+
+---
+
+## 🌱 Currently learning
+Analytics and AI-driven process flows
+
+---
+
+## 💬 Ask me about
+- Reducing incidents and contacts in e-commerce and quick commerce operations
+- Seller and vendor operations
+- SOP design and standardization
+- Quality score frameworks and calibration
+- DMAIC, VSM and root cause analysis
+- KPI governance and post-implementation control
+- Using AI to automate process work
+
+---
+
+## 📫 Let's connect
+[LinkedIn](https://linkedin.com/in/jaya-deshkar-a47a60239) · [Email](mailto:jayadeshkar1021@gmail.com) · [Resume](https://drive.google.com/file/d/1OBaYYHjgLq-GE4BSlT5IrJVSK7eJLnVV/view?usp=drive_link)
