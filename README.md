@@ -17,7 +17,7 @@ I find where processes break down and fix them with data, so the improvements la
 <p align="center">
 <a href="https://linkedin.com/in/jaya-deshkar-a47a60239"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:jayadeshkar1021@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?logo=gmail&logoColor=white" alt="Email"></a>
-<a href="https://drive.google.com/file/d/1OBaYYHjgLq-GE4BSlT5IrJVSK7eJLnVV/view?usp=drive_link"><img src="https://img.shields.io/badge/Resume-View-0F766E" alt="Resume"></a>
+<a href="https://drive.google.com/file/d/1VDSS6EAk1fxZbRGbH9Mf4UpwA7CFawI6/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-View-0F766E" alt="Resume"></a>
 </p>
 
 ---
@@ -73,4 +73,4 @@ Analytics and AI-driven process flows
 ---
 
 ## 📫 Let's connect
-[LinkedIn](https://linkedin.com/in/jaya-deshkar-a47a60239) · [Email](mailto:jayadeshkar1021@gmail.com) · [Resume](https://drive.google.com/file/d/1OBaYYHjgLq-GE4BSlT5IrJVSK7eJLnVV/view?usp=drive_link)
+[LinkedIn](https://linkedin.com/in/jaya-deshkar-a47a60239) · [Email](mailto:jayadeshkar1021@gmail.com) · [Resume](https://drive.google.com/file/d/1VDSS6EAk1fxZbRGbH9Mf4UpwA7CFawI6/view?usp=sharing)
