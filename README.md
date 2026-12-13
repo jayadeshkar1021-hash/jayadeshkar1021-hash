@@ -3,7 +3,7 @@
 <h3 align="center">Process Excellence · Program & Project Management · Continuous Improvement · Operational Excellence</h3>
 
 <p align="center">
-📍 Bengaluru, India &nbsp;|&nbsp; E-commerce (Flipkart) · Quick Commerce (Swiggy) . BPO (Globiva)
+📍 Bengaluru, India &nbsp;|&nbsp; E-commerce (Flipkart) · Quick Commerce (Swiggy)
 </p>
 
 <p align="center">
@@ -38,11 +38,11 @@ I find where processes break down and fix them with data, so the improvements la
 
 | Project | Problem | What I did | Result | Project link |
 |---|---|---|---|---|
-| **Incidents and Contact Reduction** | Seller incidents and contacts rose because sellers kept following up on the same incidents, breaching our metrics and hurting seller satisfaction. | Full DMAIC: SQL data extraction and validation, Pareto (top 10 issue types = 70% of incidents), SIPOC, VoC to CTQ, 50+ ticket audits per issue type, VSM, fishbone RCA. Removed non-value-add validations, rearranged steps, updated POCs, TATs and help centre articles, and fixed dashboards and the ticket counting pattern. Aligned product, accounting, settlement, vendors, operations, quality and training. | **-28%** contacts · **-19%** contacts per incident · **-11%** incidents · SSAT **60% → 72%** | [View case study](https://github.com/jayadeshkar1021-hash/incidents-contact-reduction) |
-| **SOP Standardization** | Seller SOPs had 185 overlapping issue types, which made them hard to use. | Grouped issue types into categories (Tax, GST, Payments, Reconciliation, Payment Received), kept the Pareto issue types and redesigned the content. | **185 → 85** issue types (target 100) | [View case study](https://github.com/jayadeshkar1021-hash/sop-standardization) |
-| **Quality Score Improvement** | Quality score baseline was 80%. | Pareto on error types, root cause analysis, SOP and training updates, calibration and post-implementation audits. | **+17%** quality score | [View case study](https://github.com/jayadeshkar1021-hash/quality-score-improvement) |
+| **Incidents and Contact Reduction** | Seller incidents and contacts rose because sellers kept following up on the same incidents, breaching our metrics and hurting seller satisfaction. | Full DMAIC: SQL data extraction and validation, Pareto (top 10 issue types = 70% of incidents), SIPOC, VoC to CTQ, 50+ ticket audits per issue type, VSM, fishbone RCA. Removed non-value-add validations, rearranged steps, updated POCs, TATs and help centre articles, and fixed dashboards and the ticket counting pattern. Aligned product, accounting, settlement, vendors, operations, quality and training. | **-28%** contacts · **-19%** contacts per incident · **-11%** incidents · SSAT **60% → 72%** | [View case study](https://github.com/jayadeshkar1021-hash/jayadeshkar1021-hash/blob/main/projects/incidents-contact-reduction/README.md) |
+| **SOP Standardization** | Seller SOPs had 185 overlapping issue types, which made them hard to use. | Grouped issue types into categories (Tax, GST, Payments, Reconciliation, Payment Received), kept the Pareto issue types and redesigned the content. | **185 → 85** issue types (target 100) | [View case study](https://github.com/jayadeshkar1021-hash/jayadeshkar1021-hash/blob/main/projects/sop-standardization/README.md) |
+| **Quality Score Improvement** | Quality score baseline was 80%. | Pareto on error types, root cause analysis, SOP and training updates, calibration and post-implementation audits. | **+17%** quality score | [View case study](https://github.com/jayadeshkar1021-hash/jayadeshkar1021-hash/blob/main/projects/quality-score-improvement/README.md) |
 
-➡️ Full case studies: [add your portfolio link]
+➡️ **[View all projects with full details](https://github.com/jayadeshkar1021-hash/jayadeshkar1021-hash/blob/main/projects/README.md)**
 
 ---
 
