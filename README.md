@@ -42,8 +42,6 @@ I find where processes break down and fix them with data, so the improvements la
 | **SOP Standardization** | Seller SOPs had 185 overlapping issue types, which made them hard to use. | Grouped issue types into categories (Tax, GST, Payments, Reconciliation, Payment Received), kept the Pareto issue types and redesigned the content. | **185 → 85** issue types (target 100) | [View case study](https://github.com/jayadeshkar1021-hash/jayadeshkar1021-hash/blob/main/projects/sop-standardization/README.md) |
 | **Quality Score Improvement** | Quality score baseline was 80%. | Pareto on error types, root cause analysis, SOP and training updates, calibration and post-implementation audits. | **+17%** quality score | [View case study](https://github.com/jayadeshkar1021-hash/jayadeshkar1021-hash/blob/main/projects/quality-score-improvement/README.md) |
 
-➡️ **[View all projects with full details](https://github.com/jayadeshkar1021-hash/jayadeshkar1021-hash/blob/main/projects/README.md)**
-
 ---
 
 ## 🛠️ Skills and tools
