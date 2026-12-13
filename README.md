@@ -3,7 +3,7 @@
 <h3 align="center">Process Excellence · Program & Project Management · Continuous Improvement · Operational Excellence</h3>
 
 <p align="center">
-📍 Bengaluru, India &nbsp;|&nbsp; E-commerce (Flipkart) · Quick Commerce (Swiggy)
+📍 Bengaluru, India &nbsp;|&nbsp; E-commerce (Flipkart) · Quick Commerce (Swiggy) . BPO (Globiva)
 </p>
 
 <p align="center">
