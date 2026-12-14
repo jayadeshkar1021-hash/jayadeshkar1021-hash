@@ -1,4 +1,4 @@
-# Order Cancellation Reduction: In-Transit Meal Delivery
+# Order Cancellation Reduction: In-Transit Food Delivery
 
 ![Cancellation rate](https://img.shields.io/badge/Cancellation%20rate-69%25%20%E2%86%92%2023%25-0F766E)
 ![On time](https://img.shields.io/badge/Riders%205%2B%20min%20early-29%25%20%E2%86%92%2089%25-0F766E)
