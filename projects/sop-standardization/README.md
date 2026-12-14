@@ -7,7 +7,7 @@
 ![Method](https://img.shields.io/badge/Method-BPMN%20As--Is%20%2F%20To--Be-14213D)
 ![Domain](https://img.shields.io/badge/Domain-E--commerce-0A66C2)
 
-## In one minute
+## Project Overview
 Seller SOPs had **185 issue types** that were mixed together with no clear structure. Agents spent a long time searching, and **30 out of 100 sampled tickets were tagged incorrectly**. I mapped the As-Is flow in BPMN, found the pain points, grouped the issue types into categories, kept the issue types that carry the most incident flow, and re-engineered every category in a To-Be flow. The result is a fully sorted SOP with **7 categories and 85 issue types**, 15 fewer than the target of 100. I worked with Operations, Training and Quality to roll it out and monitor it over 6 weeks.
 
 | | |
