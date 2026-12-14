@@ -8,7 +8,6 @@
 ![Method](https://img.shields.io/badge/Method-DMAIC-14213D)
 ![Domain](https://img.shields.io/badge/Domain-Customer%20support-0A66C2)
 
-## In one minute
 Customer support quality was at **75%** against a target of **90%**. Across more than 60 agents handling voice, chat, escalation and troubleshooting queries, I ran a DMAIC project: audited 100+ calls to set the baseline, used Pareto to find the top error types, found root causes in people, process and tools with root cause analysis, and fixed them with SOP updates, a new knowledge base inside the CRM, tiered training and weekly calibrations. In 8 weeks, quality score rose to **93%** and CSAT rose from **77% to 95%**, both beating their targets (90% and 87%).
 
 | | |
