@@ -8,7 +8,7 @@
 ![Method](https://img.shields.io/badge/Method-DMAIC-14213D)
 ![Domain](https://img.shields.io/badge/Domain-E--commerce-0A66C2)
 
-## In one minute
+## Project Overview
 Sellers were raising the same incidents again and again, which pushed up incidents and contacts and hurt seller satisfaction. I ran an end-to-end DMAIC project: pulled and validated the data, used Pareto to find the 10 issue types behind **70% of incidents**, listened to sellers through VoC and ticket audits, found root causes across people, process, product and data, and fixed them through SOP, help centre and product changes. In 8 to 10 weeks, seller contacts fell **28%** (40,500 to 29,000), contacts per incident dropped from **1.50 to 1.21**, and seller satisfaction (SSAT) rose from **60% to 72%**.
 
 | | |
