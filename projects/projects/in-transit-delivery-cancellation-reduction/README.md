@@ -2,7 +2,7 @@
 
 ![Cancellation rate](https://img.shields.io/badge/Cancellation%20rate-69%25%20%E2%86%92%2023%25-0F766E)
 ![On time](https://img.shields.io/badge/Riders%205%2B%20min%20early-29%25%20%E2%86%92%2089%25-0F766E)
-![SLA](https://img.shields.io/badge/Packed%20within%20SLA-87%25%20%E2%86%92%2094%25-0F766E)
+![SLA](https://img.shields.io/badge/Packed%20within%20SLA-82%25%20%E2%86%92%2089%25-0F766E)
 ![CSAT](https://img.shields.io/badge/CSAT-%2B38%25-0F766E)
 ![Duration](https://img.shields.io/badge/Duration-3%20months-14213D)
 ![Method](https://img.shields.io/badge/Method-DMAIC-14213D)
