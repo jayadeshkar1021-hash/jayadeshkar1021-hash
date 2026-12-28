@@ -153,4 +153,4 @@ Targets are proposals.
 Data is synthetic, so findings only show the method. Root causes, effort scores and targets are assumptions.
 
 ## Tools
-Python (pandas, matplotlib). The Excel steps above can be used to verify the figures.
+Excel, Lucidchart
