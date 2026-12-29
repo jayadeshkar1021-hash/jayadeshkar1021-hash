@@ -5,7 +5,7 @@
 ## Problem
 Customers of a payments app contact support repeatedly. Find why, decide what to fix first and design a better flow.
 
-**Data:** `support_tickets.csv`, 1,500 tickets, September to November 2026.
+**Data:** 📊 [View data](https://docs.google.com/spreadsheets/d/1vsIGeb7skl_1XSXT56vxpzhHMaqlYSIG/edit?usp=sharing), 1,500 tickets, September to November 2026.
 
 ## Summary
 - **UPI payment failed, money debited** is the largest issue: 397 tickets (26.5%).
