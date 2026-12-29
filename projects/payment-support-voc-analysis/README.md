@@ -1,6 +1,6 @@
 # VOC and Ticket Analysis: Improving Payment Support
 
-> Practice project on **synthetic (made-up) data**, prepared with AI assistance. It is not data from any company, and no result here was achieved in real life.
+> Practice project on **synthetic (made-up) data**, prepared with AI assistance. It is not data from any company.
 
 ## Problem
 Customers of a payments app contact support repeatedly. Find why, decide what to fix first and design a better flow.
@@ -9,40 +9,51 @@ Customers of a payments app contact support repeatedly. Find why, decide what to
 
 ## Summary
 - **UPI payment failed, money debited** is the largest issue: 397 tickets (26.5%).
-- Overall repeat contact rate is 27.0% and average CSAT is 2.40 out of 5.
+- Overall repeat contact rate is 27.0% and average rating is 2.40 out of 5.
+- Overall CSAT is 11.8% (ratings of 4 or 5); the remaining 88.2% are DSAT (1 to 3).
+- **Refund delayed** has the lowest CSAT (1.35%).
 - 41.5% of IVR and Chatbot tickets move to an agent.
 - Fix first: Refund delayed, UPI payment failed, money debited, Cashback not received.
 
 ## 1-3. Ticket analysis
-**Steps (Excel):** Insert > PivotTable. Rows = issue_type. Values = count of ticket_id, average of resolution_hours, average of csat_1to5.
+**Steps (Google Sheets):** Insert > Pivot table. Rows = issue_type. Values = count of ticket_id, average of resolution_hours, average of csat_1to5. CSAT % is calculated with COUNTIFS.
 
 - Share % = issue tickets / 1500 x 100
 - Cumulative % = running total of share, sorted largest first
 - Repeat rate = tickets with repeat_contact "Yes" / issue tickets x 100
+- Average rating = total of CSAT scores / rated tickets (out of 5)
+- CSAT % = ratings of 4 or 5 / rated tickets x 100
+- DSAT % = ratings of 1 to 3 / rated tickets x 100
 
-|Issue|Tickets|Share %|Cumulative %|Repeat %|Avg hours|Avg CSAT|
-|---|---|---|---|---|---|---|
-|UPI payment failed, money debited|397|26.5|26.5|33.5|30.7|2.23|
-|Refund delayed|296|19.7|46.2|37.8|48.1|2.00|
-|Recharge or bill not updated|195|13.0|59.2|16.9|18.2|2.84|
-|Cashback not received|167|11.1|70.3|10.2|24.2|2.77|
-|KYC verification|159|10.6|80.9|27.0|35.3|2.45|
-|Login or OTP issue|117|7.8|88.7|7.7|4.0|3.40|
-|Account blocked|110|7.3|96.1|28.2|40.3|1.91|
-|Wrong transfer|59|3.9|100.0|45.8|70.9|1.85|
+|Issue|Tickets|Share %|Cumulative %|Repeat %|Avg hours|Avg rating|CSAT %|
+|---|---|---|---|---|---|---|---|
+|UPI payment failed, money debited|397|26.5|26.5|33.5|30.7|2.23|5.54|
+|Refund delayed|296|19.7|46.2|37.8|48.1|2.00|1.35|
+|Recharge or bill not updated|195|13.0|59.2|16.9|18.2|2.84|22.05|
+|Cashback not received|167|11.1|70.3|10.2|24.2|2.77|19.16|
+|KYC verification|159|10.6|80.9|27.0|35.3|2.45|11.32|
+|Login or OTP issue|117|7.8|88.7|7.7|4.0|3.40|45.30|
+|Account blocked|110|7.3|96.1|28.2|40.3|1.91|2.73|
+|Wrong transfer|59|3.9|100.0|45.8|70.9|1.85|3.39|
 
 ![Pareto chart](pareto.png)
 
 Highest repeat rate: **Wrong transfer** (45.8%).
 
-## 4. Monthly trend
+Lowest CSAT: **Refund delayed** (1.35%), then **Account blocked** (2.73%) and **Wrong transfer** (3.39%). The highest, Login or OTP issue (45.30%), is still below 50%.
+
+## 4. Monthly Ticket Volume Trend
 **Steps:** Group the date column by month and count tickets.
 
-|Month|Tickets|
-|---|---|
-|2026-09|503|
-|2026-10|540|
-|2026-11|457|
+MoM growth % = (this month - last month) / last month x 100
+
+|Month|Tickets|MoM growth %|
+|---|---|---|
+|2026-09|503|-|
+|2026-10|540|+7.4|
+|2026-11|457|-15.4|
+
+Tickets peaked in October and fell in November.
 
 ## 5. VOC themes
 **Steps:** Read each unique comment, give it one theme, then count tickets by theme.
@@ -56,7 +67,7 @@ Highest repeat rate: **Wrong transfer** (45.8%).
 |Access problem|175|11.7|
 
 ## 6. CSAT by customer type
-|Customer type|Tickets|Avg CSAT|
+|Customer type|Tickets|Avg rating|
 |---|---|---|
 |Merchant|485|2.40|
 |New|494|2.40|
@@ -78,7 +89,7 @@ CSAT is almost the same for all customer types (2.40 to 2.41), so there is no me
 |UPI payment failed, money debited|29.5|
 |Cashback not received|25.4|
 
-Average CSAT: transferred 2.04, not transferred 2.50.
+Average rating: transferred 2.04, not transferred 2.50.
 
 ## 9. Root cause: UPI payment failed, money debited
 These causes are **assumptions to test**, as the data does not show them.
@@ -97,9 +108,9 @@ These causes are **assumptions to test**, as the data does not show them.
 | Policy | Long reversal window poorly explained |
 
 ## 10. Prioritization
-Impact = tickets x (5 - average CSAT) / 100. Effort is my assumption (1 low, 3 high). Priority = impact / effort.
+Impact = tickets x (5 - average rating) / 100. Effort is my assumption (1 low, 3 high). Priority = impact / effort.
 
-|Issue|Tickets|CSAT|Impact|Effort|Priority|
+|Issue|Tickets|Avg rating|Impact|Effort|Priority|
 |---|---|---|---|---|---|
 |Refund delayed|296|2.00|8.9|2|4.4|
 |UPI payment failed, money debited|397|2.23|11.0|3|3.7|
@@ -139,7 +150,8 @@ Targets are proposals.
 |Metric|Baseline|Target|
 |---|---|---|
 |Repeat rate, top issue|33.5%|25.1%|
-|CSAT, top issue|2.23|2.73|
+|Average rating, top issue|2.23|2.73|
+|CSAT %, top issue|5.54%|To be set|
 |Bot/IVR transfer, all issues|41.5%|33.2%|
 |Avg resolution hours, top issue|30.7|24.5|
 
@@ -153,4 +165,4 @@ Targets are proposals.
 Data is synthetic, so findings only show the method. Root causes, effort scores and targets are assumptions.
 
 ## Tools
-Excel, Lucidchart
+Google Sheets (pivot tables, COUNTIFS, AVERAGEIFS) and Excel.
