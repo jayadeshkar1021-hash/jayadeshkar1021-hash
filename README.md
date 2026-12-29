@@ -52,11 +52,11 @@ I find where processes break down and fix them with data, so the improvements la
 
 | | |
 |---|---|
-| **Process excellence** | Lean Six Sigma (Green Belt) · DMAIC · Kaizen · Value Stream Mapping · Pareto · Root Cause Analysis |
+| **Process excellence** | Lean Six Sigma (Green Belt) · DMAIC · Kaizen · Value Stream Mapping · Pareto · VOC Analysis · Root Cause Analysis · Customer Journey Mapping · BPMN |
 | **Business analysis** | BPMN 2.0 · As-Is/To-Be Mapping · Gap Analysis · PRD · UAT · KPI Governance |
-| **Operations and quality** | SOP Design · Quality Assurance · Seller/Vendor Operations · SLA and Escalation Management |
-| **People and delivery** | Project Management · Agile/Scrum · Stakeholder Management · Training and Coaching |
-| **Tools** | Power BI · SQL · Advanced Excel · Jira · Lucidchart · Claude AI · Microsoft Copilot |
+| **Operations and quality** | SOP Design · Quality Assurance · Seller/Vendor Operations · SLA and Escalation Management · CAPA |
+| **People and delivery** | Project/ Program Management · Agile/Scrum · Stakeholder Management · Training and Coaching |
+| **Tools** | Power BI · SQL · Advanced Excel · Jira · Lucidchart · Claude AI · Microsoft Copilot · Salesforce · Genesys · Ubona |
 
 ---
 
@@ -66,6 +66,7 @@ Analytics and AI-driven process flows
 ---
 
 ## 💬 Ask me about
+- Improving and enhancing customer experience
 - Reducing incidents and contacts in e-commerce and quick commerce operations
 - Seller and vendor operations
 - SOP design and standardization
